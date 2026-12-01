@@ -1,33 +1,47 @@
 {
-  "latest_version": "2.0.3",
-  "latest_build": 4013,
-  "apk_build": 13,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.0.3/mirai-2.0.3.apk",
+  "latest_version": "2.1.0",
+  "latest_build": 4014,
+  "apk_build": 14,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.0.3/mirai-2.0.3-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.0.3/mirai-2.0.3-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.0.3/mirai-2.0.3-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2013,
-    "armeabi-v7a": 1013,
-    "x86_64": 4013
+    "arm64-v8a": 2014,
+    "armeabi-v7a": 1014,
+    "x86_64": 4014
   },
   "sha256": {
-    "arm64-v8a": "2ff6c7ace6eee2abb6f6999045fb40dfc01ba1302c4acefe0f931594d3a8ba2d",
-    "armeabi-v7a": "c8de54e6bd5d29355c8298cd70930198488da1c1d051fae8be92f828eba5edf4",
-    "x86_64": "cf6648cd3e11c6178001cbcbbb8a3856a37d16c9a4bfd921ec9cded28c672526"
+    "arm64-v8a": "18615de0fbd3b6dae3d2700792db7a65429e5bdb9449a6dd50a0671f2bdeb2b1",
+    "armeabi-v7a": "1bfe040429eb13d213e513e8c511c03f1479d32955884697cc6b078cc8e0e645",
+    "x86_64": "426c0c706054398e572793f3ac765d1ee44568b0665077a3b967f0d1238accda"
   },
   "changelog": [
-    "Improved search results with refined poster cards, clearer metadata, and better list and grid layouts",
-    "Fixed episode counts, release years, and airing statuses across search results and anime screens",
-    "Added more anime details from AniList, including production information and redesigned character cards",
-    "Moved watch history into View all beside Continue Watching on the home screen, simplifying the bottom navigation",
-    "Fixed playback and subtitle URLs resolving incorrectly against the streaming backend",
-    "Improved subtitle rendering"
+    "Offline downloads with saved subtitles and background pause/resume, plus launcher shortcuts for Search, Explore, Downloads and Continue Watching",
+    "Four new themes — Paper, Ink, Dusk, Sakura — with a tap-to-reveal theme switch",
+    "Light/dark toggle from the home header, with matching status bar icons",
+    "Animated tab switches and page routes with predictive back",
+    "Refined shared poster transitions between screens",
+    "Settings split into focused category pages",
+    "Playback reliability and security fixes, including a stale launcher notification badge after using shortcuts"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.1.0",
+      "build": 14,
+      "changelog": [
+        "Offline downloads with saved subtitles and background pause/resume, plus launcher shortcuts for Search, Explore, Downloads and Continue Watching",
+        "Four new themes — Paper, Ink, Dusk, Sakura — with a tap-to-reveal theme switch",
+        "Light/dark toggle from the home header, with matching status bar icons",
+        "Animated tab switches and page routes with predictive back",
+        "Refined shared poster transitions between screens",
+        "Settings split into focused category pages",
+        "Playback reliability and security fixes, including a stale launcher notification badge after using shortcuts"
+      ]
+    },
     {
       "version": "2.0.3",
       "build": 13,
