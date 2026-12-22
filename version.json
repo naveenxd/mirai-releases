@@ -1,34 +1,47 @@
 {
-  "latest_version": "2.1.0",
-  "latest_build": 4014,
-  "apk_build": 14,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0.apk",
+  "latest_version": "2.2.0",
+  "latest_build": 4015,
+  "apk_build": 15,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.1.0/mirai-2.1.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2014,
-    "armeabi-v7a": 1014,
-    "x86_64": 4014
+    "arm64-v8a": 2015,
+    "armeabi-v7a": 1015,
+    "x86_64": 4015
   },
   "sha256": {
-    "arm64-v8a": "18615de0fbd3b6dae3d2700792db7a65429e5bdb9449a6dd50a0671f2bdeb2b1",
-    "armeabi-v7a": "1bfe040429eb13d213e513e8c511c03f1479d32955884697cc6b078cc8e0e645",
-    "x86_64": "426c0c706054398e572793f3ac765d1ee44568b0665077a3b967f0d1238accda"
+    "arm64-v8a": "b292340773e26a50f8e1942fe0037cd5ca39cd53a76ddb3b031f9c4e4b781552",
+    "armeabi-v7a": "8d3d01b497b2d32e085630aa171d06edad30bbdc314d667a047408f84650abe9",
+    "x86_64": "52dcbab81623b2699138f8c4a1b9f462d2c4cc31979b85a92ec9c65dc9603cb3"
   },
   "changelog": [
-    "Offline downloads with saved subtitles and background pause/resume, plus launcher shortcuts for Search, Explore, Downloads and Continue Watching",
-    "Four new themes — Paper, Ink, Dusk, Sakura — with a tap-to-reveal theme switch",
-    "Light/dark toggle from the home header, with matching status bar icons",
-    "Animated tab switches and page routes with predictive back",
-    "Refined shared poster transitions between screens",
-    "Settings split into focused category pages",
-    "Playback reliability and security fixes, including a stale launcher notification badge after using shortcuts"
+    "AniList account integration with OAuth sign-in, token fallback, automatic episode progress syncing, offline queue retry and expiring-session warnings",
+    "New Account, Lists, Statistics, Achievements and monthly History screens with disk caching, shareable profile/achievement cards, activity likes and voice-actor views",
+    "Expanded AniList list editor with direct progress controls, start/complete dates, repeats, notes, privacy/favourite flags, custom list filters, title search and airing metadata",
+    "Android 13+ monochrome themed launcher icon while keeping the existing app icon",
+    "Limited active streaming providers to AnimeP and AnimeGG while preserving backend stream headers",
+    "Preserved fractional episode numbers across tracking and downloads",
+    "Fixed cold-start routing, sync baselines, player orientation, startup connectivity retries, maintenance button styling and cancelling an in-progress AniList browser sign-in"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.2.0",
+      "build": 15,
+      "changelog": [
+        "AniList account integration with OAuth sign-in, token fallback, automatic episode progress syncing, offline queue retry and expiring-session warnings",
+        "New Account, Lists, Statistics, Achievements and monthly History screens with disk caching, shareable profile/achievement cards, activity likes and voice-actor views",
+        "Expanded AniList list editor with direct progress controls, start/complete dates, repeats, notes, privacy/favourite flags, custom list filters, title search and airing metadata",
+        "Android 13+ monochrome themed launcher icon while keeping the existing app icon",
+        "Limited active streaming providers to AnimeP and AnimeGG while preserving backend stream headers",
+        "Preserved fractional episode numbers across tracking and downloads",
+        "Fixed cold-start routing, sync baselines, player orientation, startup connectivity retries, maintenance button styling and cancelling an in-progress AniList browser sign-in"
+      ]
+    },
     {
       "version": "2.1.0",
       "build": 14,
