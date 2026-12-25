@@ -1,34 +1,47 @@
 {
-  "latest_version": "2.2.0",
-  "latest_build": 4015,
-  "apk_build": 15,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0.apk",
+  "latest_version": "2.3.0",
+  "latest_build": 4016,
+  "apk_build": 16,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.2.0/mirai-2.2.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2015,
-    "armeabi-v7a": 1015,
-    "x86_64": 4015
+    "arm64-v8a": 2016,
+    "armeabi-v7a": 1016,
+    "x86_64": 4016
   },
   "sha256": {
-    "arm64-v8a": "b292340773e26a50f8e1942fe0037cd5ca39cd53a76ddb3b031f9c4e4b781552",
-    "armeabi-v7a": "8d3d01b497b2d32e085630aa171d06edad30bbdc314d667a047408f84650abe9",
-    "x86_64": "52dcbab81623b2699138f8c4a1b9f462d2c4cc31979b85a92ec9c65dc9603cb3"
+    "arm64-v8a": "850340dffd0573e5368c64e25c9c8857783f91c312753f0c793725e1dbed36e9",
+    "armeabi-v7a": "c0ab0f8b3bdde81324f25d48fd993fda79084bea5a0a3f8a5ef7ea25bf72dc10",
+    "x86_64": "2cc0f14bf8b878a9e431d51016bcb1038f5f4366203d28b37f572bc11f687665"
   },
   "changelog": [
-    "AniList account integration with OAuth sign-in, token fallback, automatic episode progress syncing, offline queue retry and expiring-session warnings",
-    "New Account, Lists, Statistics, Achievements and monthly History screens with disk caching, shareable profile/achievement cards, activity likes and voice-actor views",
-    "Expanded AniList list editor with direct progress controls, start/complete dates, repeats, notes, privacy/favourite flags, custom list filters, title search and airing metadata",
-    "Android 13+ monochrome themed launcher icon while keeping the existing app icon",
-    "Limited active streaming providers to AnimeP and AnimeGG while preserving backend stream headers",
-    "Preserved fractional episode numbers across tracking and downloads",
-    "Fixed cold-start routing, sync baselines, player orientation, startup connectivity retries, maintenance button styling and cancelling an in-progress AniList browser sign-in"
+    "Added API key authentication for Mirai backend requests, proxied images, downloads, shortcuts, and lock-screen player artwork",
+    "Added local backup and restore for settings, watch history, progress, and download metadata (re-syncs reminders and blocks unsafe restore paths)",
+    "Added Airing Schedule screen with local episode reminders, cold-start restore for followed shows, and tap-to-open navigation to the anime",
+    "Added Search and Explore filters with redesigned genre results pages",
+    "Added shareable AniList list and monthly history recap cards",
+    "Fixed AniList progress sync when providers use shifted or continuous episode numbering (such as 13–24 for a 12-episode season), preventing premature completion, and preserved fractional episode ordering and resume matching",
+    "Silenced Gradle native access warnings on JDK 25"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.3.0",
+      "build": 16,
+      "changelog": [
+        "Added API key authentication for Mirai backend requests, proxied images, downloads, shortcuts, and lock-screen player artwork",
+        "Added local backup and restore for settings, watch history, progress, and download metadata (re-syncs reminders and blocks unsafe restore paths)",
+        "Added Airing Schedule screen with local episode reminders, cold-start restore for followed shows, and tap-to-open navigation to the anime",
+        "Added Search and Explore filters with redesigned genre results pages",
+        "Added shareable AniList list and monthly history recap cards",
+        "Fixed AniList progress sync when providers use shifted or continuous episode numbering (such as 13–24 for a 12-episode season), preventing premature completion, and preserved fractional episode ordering and resume matching",
+        "Silenced Gradle native access warnings on JDK 25"
+      ]
+    },
     {
       "version": "2.2.0",
       "build": 15,
