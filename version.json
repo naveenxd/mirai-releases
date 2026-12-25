@@ -1,31 +1,41 @@
 {
-  "latest_version": "2.4.0",
-  "latest_build": 4017,
-  "apk_build": 17,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0.apk",
+  "latest_version": "2.5.0",
+  "latest_build": 4018,
+  "apk_build": 18,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.5.0/mirai-2.5.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.5.0/mirai-2.5.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.5.0/mirai-2.5.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.5.0/mirai-2.5.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2017,
-    "armeabi-v7a": 1017,
-    "x86_64": 4017
+    "arm64-v8a": 2018,
+    "armeabi-v7a": 1018,
+    "x86_64": 4018
   },
   "sha256": {
-    "arm64-v8a": "db9e76e5dbbb087e08959bef17a116ac3b7cf35d7b8b95f5f62c319f592e860a",
-    "armeabi-v7a": "ba1c0ec5545bdf5047ce5cf50d968e0fcc081fa1d61570bc09370fac404cf7bd",
-    "x86_64": "28aec45482d44f56a13096220025acecd5a2640d35722834d1eb13ffe3060185"
+    "arm64-v8a": "6c9bcad3070ab8e9233dc4071545076bcbaa2d0d75c993eb9feb7c315691bbe9",
+    "armeabi-v7a": "5a6c62abbb2c0d2881f9187b73ae65aae19f71565567e2e7620aff43c18a89a4",
+    "x86_64": "267aab43cd5e6c1dd75e56c70b37897196f133b42452605f5d0cf2e57c8505c0"
   },
   "changelog": [
-    "Added year-agnostic AniList Wrapped powered by your full AniList library and activity log (including private entries when signed in)",
-    "Added three live Wrapped styles (Print, Cinema, and Swiss) with a year picker, full-year activity heatmap, 24-hour local watch clock, genres, animation studios, voice actors, staff, superlatives, and theme-matched shareable recap cards",
-    "Added a dismissible year-end Wrapped banner on Home (Dec–Jan) and a permanent Wrapped entry in Account",
-    "Fixed the Home search bar disappearing visually after returning from Search"
+    "Expanded AniList Wrapped from 10 to 12 slides with Chapters (first/last finish, longest commitment, fastest binge, average days to finish), Eras & Formats (seasonal vs backlog split, decades, format hours, oldest/newest), and Scores (1–10 distribution, rater personality, most common score, 10/10 count)",
+    "Added richer breakdowns including weekday watching chart, activity mix chips, currently watching count, all-time completion share, fanned cover posters, studio lead titles with mean scores, voice actor character credits, and toughest critique",
+    "Added slide entrance animations across Wrapped: count-up hero numbers, staggered reveals, growing chart bars, animated Jan–Dec heatmap wave, parallax swipe transitions, smooth Print/Cinema/Swiss crossfades, and Cinema backdrop motion",
+    "Added Top Voice, Peak Month, and YoY growth to the shareable recap card and bumped the Wrapped cache key so reports refresh with the new stats"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.5.0",
+      "build": 18,
+      "changelog": [
+        "Expanded AniList Wrapped from 10 to 12 slides with Chapters (first/last finish, longest commitment, fastest binge, average days to finish), Eras & Formats (seasonal vs backlog split, decades, format hours, oldest/newest), and Scores (1–10 distribution, rater personality, most common score, 10/10 count)",
+        "Added richer breakdowns including weekday watching chart, activity mix chips, currently watching count, all-time completion share, fanned cover posters, studio lead titles with mean scores, voice actor character credits, and toughest critique",
+        "Added slide entrance animations across Wrapped: count-up hero numbers, staggered reveals, growing chart bars, animated Jan–Dec heatmap wave, parallax swipe transitions, smooth Print/Cinema/Swiss crossfades, and Cinema backdrop motion",
+        "Added Top Voice, Peak Month, and YoY growth to the shareable recap card and bumped the Wrapped cache key so reports refresh with the new stats"
+      ]
+    },
     {
       "version": "2.4.0",
       "build": 17,
