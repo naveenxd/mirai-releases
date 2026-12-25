@@ -1,34 +1,41 @@
 {
-  "latest_version": "2.3.0",
-  "latest_build": 4016,
-  "apk_build": 16,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0.apk",
+  "latest_version": "2.4.0",
+  "latest_build": 4017,
+  "apk_build": 17,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.3.0/mirai-2.3.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.4.0/mirai-2.4.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2016,
-    "armeabi-v7a": 1016,
-    "x86_64": 4016
+    "arm64-v8a": 2017,
+    "armeabi-v7a": 1017,
+    "x86_64": 4017
   },
   "sha256": {
-    "arm64-v8a": "850340dffd0573e5368c64e25c9c8857783f91c312753f0c793725e1dbed36e9",
-    "armeabi-v7a": "c0ab0f8b3bdde81324f25d48fd993fda79084bea5a0a3f8a5ef7ea25bf72dc10",
-    "x86_64": "2cc0f14bf8b878a9e431d51016bcb1038f5f4366203d28b37f572bc11f687665"
+    "arm64-v8a": "db9e76e5dbbb087e08959bef17a116ac3b7cf35d7b8b95f5f62c319f592e860a",
+    "armeabi-v7a": "ba1c0ec5545bdf5047ce5cf50d968e0fcc081fa1d61570bc09370fac404cf7bd",
+    "x86_64": "28aec45482d44f56a13096220025acecd5a2640d35722834d1eb13ffe3060185"
   },
   "changelog": [
-    "Added API key authentication for Mirai backend requests, proxied images, downloads, shortcuts, and lock-screen player artwork",
-    "Added local backup and restore for settings, watch history, progress, and download metadata (re-syncs reminders and blocks unsafe restore paths)",
-    "Added Airing Schedule screen with local episode reminders, cold-start restore for followed shows, and tap-to-open navigation to the anime",
-    "Added Search and Explore filters with redesigned genre results pages",
-    "Added shareable AniList list and monthly history recap cards",
-    "Fixed AniList progress sync when providers use shifted or continuous episode numbering (such as 13–24 for a 12-episode season), preventing premature completion, and preserved fractional episode ordering and resume matching",
-    "Silenced Gradle native access warnings on JDK 25"
+    "Added year-agnostic AniList Wrapped powered by your full AniList library and activity log (including private entries when signed in)",
+    "Added three live Wrapped styles (Print, Cinema, and Swiss) with a year picker, full-year activity heatmap, 24-hour local watch clock, genres, animation studios, voice actors, staff, superlatives, and theme-matched shareable recap cards",
+    "Added a dismissible year-end Wrapped banner on Home (Dec–Jan) and a permanent Wrapped entry in Account",
+    "Fixed the Home search bar disappearing visually after returning from Search"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.4.0",
+      "build": 17,
+      "changelog": [
+        "Added year-agnostic AniList Wrapped powered by your full AniList library and activity log (including private entries when signed in)",
+        "Added three live Wrapped styles (Print, Cinema, and Swiss) with a year picker, full-year activity heatmap, 24-hour local watch clock, genres, animation studios, voice actors, staff, superlatives, and theme-matched shareable recap cards",
+        "Added a dismissible year-end Wrapped banner on Home (Dec–Jan) and a permanent Wrapped entry in Account",
+        "Fixed the Home search bar disappearing visually after returning from Search"
+      ]
+    },
     {
       "version": "2.3.0",
       "build": 16,
