@@ -1,31 +1,39 @@
 {
-  "latest_version": "2.6.0",
-  "latest_build": 4019,
-  "apk_build": 19,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.0/mirai-2.6.0.apk",
+  "latest_version": "2.6.1",
+  "latest_build": 4020,
+  "apk_build": 20,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.0/mirai-2.6.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.0/mirai-2.6.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.0/mirai-2.6.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2019,
-    "armeabi-v7a": 1019,
-    "x86_64": 4019
+    "arm64-v8a": 2020,
+    "armeabi-v7a": 1020,
+    "x86_64": 4020
   },
   "sha256": {
-    "arm64-v8a": "bbe0c1c17288f74fb32400e6d3f30f119651f849b30c8b1ec865e86c6d7935e9",
-    "armeabi-v7a": "fae6a0a5d0ad764322b6f68343ac5ce2edb7270731bb91823ebe69910b8bf60d",
-    "x86_64": "8accf6fade514e07abdd60147ea07bfe7cc3400630b705485037cb2c27da4a19"
+    "arm64-v8a": "9361827a55c673ce45e89c75b60de88e650e4cacd5c6c6d2f25473b20f36980f",
+    "armeabi-v7a": "45b290d2f48268643f33c7e6639af13226a117610629d331e38e9edfaab41ab6",
+    "x86_64": "bfafc2d521586988e54ce63add9b340c63aa9cda24cc4cbe34652034dea9a2c7"
   },
   "changelog": [
-    "Added a pattern-driven Wrapped story engine that dynamically chooses, orders, and writes each user's Wrapped slides and viewer archetype based on their actual AniList habits (such as YoY surge, cinema-heavy years, 20+ year spans, binge spikes, studio loyalty, tough scoring, drop rates, rewatches, familiar voice actors, and original/non-JP picks)",
-    "Added signed-in Account Pulse insights showing share of lifetime watch time, score delta vs your all-time mean, all-time favourite anime/studio/staff overlaps, private entry counts, notes written, and activity likes/replies (while keeping private titles out of public-facing picks)",
-    "Added source material (Manga, Original, Light Novel, etc.) and country breakdowns to Eras & Formats",
-    "Updated the Wrapped share card to highlight your derived archetype and proof chips across Print, Cinema, and Swiss styles, and bumped the Wrapped cache key to refresh reports automatically"
+    "Redesigned the bottom navigation bar with a sleek frosted capsule, clean thin border, and accent-tinted active indicator",
+    "Added smooth spring-based drag-to-switch gestures so you can tap or slide directly across tabs",
+    "Refined light and dark theme contrast and press feedback with a flatter, shadow-free look"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.6.1",
+      "build": 20,
+      "changelog": [
+        "Redesigned the bottom navigation bar with a sleek frosted capsule, clean thin border, and accent-tinted active indicator",
+        "Added smooth spring-based drag-to-switch gestures so you can tap or slide directly across tabs",
+        "Refined light and dark theme contrast and press feedback with a flatter, shadow-free look"
+      ]
+    },
     {
       "version": "2.6.0",
       "build": 19,
