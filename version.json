@@ -1,30 +1,41 @@
 {
-  "latest_version": "2.6.1",
-  "latest_build": 4020,
-  "apk_build": 20,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1.apk",
+  "latest_version": "2.6.2",
+  "latest_build": 4021,
+  "apk_build": 21,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.1/mirai-2.6.1-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2020,
-    "armeabi-v7a": 1020,
-    "x86_64": 4020
+    "arm64-v8a": 2021,
+    "armeabi-v7a": 1021,
+    "x86_64": 4021
   },
   "sha256": {
-    "arm64-v8a": "9361827a55c673ce45e89c75b60de88e650e4cacd5c6c6d2f25473b20f36980f",
-    "armeabi-v7a": "45b290d2f48268643f33c7e6639af13226a117610629d331e38e9edfaab41ab6",
-    "x86_64": "bfafc2d521586988e54ce63add9b340c63aa9cda24cc4cbe34652034dea9a2c7"
+    "arm64-v8a": "17716a7a7f91b3c51525e48d8c4d821676f94c8c5c58322e30a724228259f307",
+    "armeabi-v7a": "fab107c7b0dd307d8a716cbd8c48f1cfa700ee709da715c56b7dcfae295ae1f8",
+    "x86_64": "0ec01c8457261eba0ce22719a3b929fa5bac9231e118ac472e6970c091e8af20"
   },
   "changelog": [
-    "Redesigned the bottom navigation bar with a sleek frosted capsule, clean thin border, and accent-tinted active indicator",
-    "Added smooth spring-based drag-to-switch gestures so you can tap or slide directly across tabs",
-    "Refined light and dark theme contrast and press feedback with a flatter, shadow-free look"
+    "Fixed AniList Wrapped failing to load due to an unsupported activity field, and surfaced real GraphQL error messages instead of generic connection errors",
+    "Expanded Wrapped Account Pulse with full signed-in AniList data: all-time episode share, score spread, all-time streaks, favourite character matches, and career #1 genre, studio, voice actor, tag, and country comparisons",
+    "Kept private anime titles excluded from most-liked Wrapped highlights by cross-referencing private list entries, and refreshed the Wrapped cache key",
+    "Updated the Lists bottom navigation icon to a cleaner filter glyph"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.6.2",
+      "build": 21,
+      "changelog": [
+        "Fixed AniList Wrapped failing to load due to an unsupported activity field, and surfaced real GraphQL error messages instead of generic connection errors",
+        "Expanded Wrapped Account Pulse with full signed-in AniList data: all-time episode share, score spread, all-time streaks, favourite character matches, and career #1 genre, studio, voice actor, tag, and country comparisons",
+        "Kept private anime titles excluded from most-liked Wrapped highlights by cross-referencing private list entries, and refreshed the Wrapped cache key",
+        "Updated the Lists bottom navigation icon to a cleaner filter glyph"
+      ]
+    },
     {
       "version": "2.6.1",
       "build": 20,
