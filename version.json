@@ -1,31 +1,37 @@
 {
-  "latest_version": "2.6.2",
-  "latest_build": 4021,
-  "apk_build": 21,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2.apk",
+  "latest_version": "2.6.3",
+  "latest_build": 4022,
+  "apk_build": 22,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.2/mirai-2.6.2-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2021,
-    "armeabi-v7a": 1021,
-    "x86_64": 4021
+    "arm64-v8a": 2022,
+    "armeabi-v7a": 1022,
+    "x86_64": 4022
   },
   "sha256": {
-    "arm64-v8a": "17716a7a7f91b3c51525e48d8c4d821676f94c8c5c58322e30a724228259f307",
-    "armeabi-v7a": "fab107c7b0dd307d8a716cbd8c48f1cfa700ee709da715c56b7dcfae295ae1f8",
-    "x86_64": "0ec01c8457261eba0ce22719a3b929fa5bac9231e118ac472e6970c091e8af20"
+    "arm64-v8a": "4d2d15bff043fd36c6f611d118094beb0c7bc1afffc274319ba013854305028f",
+    "armeabi-v7a": "9917868bce12afe5aa6389c9121d051ca24799b93b1cf14344c1183224935121",
+    "x86_64": "8cba788baba4450f378c5ddf10fc569a2b604c613aa678712a83790f1b7fb243"
   },
   "changelog": [
-    "Fixed AniList Wrapped failing to load due to an unsupported activity field, and surfaced real GraphQL error messages instead of generic connection errors",
-    "Expanded Wrapped Account Pulse with full signed-in AniList data: all-time episode share, score spread, all-time streaks, favourite character matches, and career #1 genre, studio, voice actor, tag, and country comparisons",
-    "Kept private anime titles excluded from most-liked Wrapped highlights by cross-referencing private list entries, and refreshed the Wrapped cache key",
-    "Updated the Lists bottom navigation icon to a cleaner filter glyph"
+    "Fixed the Wrapped top progress indicator so active and completed segments fill and animate properly, added a live slide counter, and made segments tappable to jump directly to any slide",
+    "Enhanced the bottom navigation bar with a stronger frosted glass blur so content smoothly shows through in both dark and light themes"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.6.3",
+      "build": 22,
+      "changelog": [
+        "Fixed the Wrapped top progress indicator so active and completed segments fill and animate properly, added a live slide counter, and made segments tappable to jump directly to any slide",
+        "Enhanced the bottom navigation bar with a stronger frosted glass blur so content smoothly shows through in both dark and light themes"
+      ]
+    },
     {
       "version": "2.6.2",
       "build": 21,
