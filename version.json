@@ -1,29 +1,41 @@
 {
-  "latest_version": "2.6.3",
-  "latest_build": 4022,
-  "apk_build": 22,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3.apk",
+  "latest_version": "2.6.4",
+  "latest_build": 4023,
+  "apk_build": 23,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.3/mirai-2.6.3-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2022,
-    "armeabi-v7a": 1022,
-    "x86_64": 4022
+    "arm64-v8a": 2023,
+    "armeabi-v7a": 1023,
+    "x86_64": 4023
   },
   "sha256": {
-    "arm64-v8a": "4d2d15bff043fd36c6f611d118094beb0c7bc1afffc274319ba013854305028f",
-    "armeabi-v7a": "9917868bce12afe5aa6389c9121d051ca24799b93b1cf14344c1183224935121",
-    "x86_64": "8cba788baba4450f378c5ddf10fc569a2b604c613aa678712a83790f1b7fb243"
+    "arm64-v8a": "0aab46693df971ee64cad867a685b11807607ae54b50ffc20bd1e913b4fa90d0",
+    "armeabi-v7a": "97ca539491efb45df18f5a14f8151ddb635a6b7cb7a4bc799a0f5a80ab3a0c9a",
+    "x86_64": "c68d5ba455c6727dd233bf307b09f415d09e9459cd04c79815d4571f9534f713"
   },
   "changelog": [
-    "Fixed the Wrapped top progress indicator so active and completed segments fill and animate properly, added a live slide counter, and made segments tappable to jump directly to any slide",
-    "Enhanced the bottom navigation bar with a stronger frosted glass blur so content smoothly shows through in both dark and light themes"
+    "Fixed AniList auto-update for shifted season/cour numbering (e.g. Ep 13–25 mapping to AniList Ep 1–13) and multiplication-sign title matching (`SPY×FAMILY Part 2` / `Cour 2`)",
+    "Fixed 100% episode completion silently skipping progress save & AniList sync, lowered default completion threshold to 85% (configurable 75%–95%), and bypassed stale baselines for live watches",
+    "Added AniList synced/pending episode badges, `AL` episode labels, long-press mark-watched actions, live-preview episode offset editor, and a Continue Ep quick button on the Watch tab",
+    "Enabled `+1` progress increments for airing shows on Lists, added honest queued vs synced player toasts, and added a Pending Queue viewer with threshold controls in Tracking Settings"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.6.4",
+      "build": 23,
+      "changelog": [
+        "Fixed AniList auto-update for shifted season/cour numbering (e.g. Ep 13–25 mapping to AniList Ep 1–13) and multiplication-sign title matching (`SPY×FAMILY Part 2` / `Cour 2`)",
+        "Fixed 100% episode completion silently skipping progress save & AniList sync, lowered default completion threshold to 85% (configurable 75%–95%), and bypassed stale baselines for live watches",
+        "Added AniList synced/pending episode badges, `AL` episode labels, long-press mark-watched actions, live-preview episode offset editor, and a Continue Ep quick button on the Watch tab",
+        "Enabled `+1` progress increments for airing shows on Lists, added honest queued vs synced player toasts, and added a Pending Queue viewer with threshold controls in Tracking Settings"
+      ]
+    },
     {
       "version": "2.6.3",
       "build": 22,
