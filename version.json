@@ -1,31 +1,41 @@
 {
-  "latest_version": "2.6.4",
-  "latest_build": 4023,
-  "apk_build": 23,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4.apk",
+  "latest_version": "2.7.0",
+  "latest_build": 4024,
+  "apk_build": 24,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.6.4/mirai-2.6.4-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2023,
-    "armeabi-v7a": 1023,
-    "x86_64": 4023
+    "arm64-v8a": 2024,
+    "armeabi-v7a": 1024,
+    "x86_64": 4024
   },
   "sha256": {
-    "arm64-v8a": "0aab46693df971ee64cad867a685b11807607ae54b50ffc20bd1e913b4fa90d0",
-    "armeabi-v7a": "97ca539491efb45df18f5a14f8151ddb635a6b7cb7a4bc799a0f5a80ab3a0c9a",
-    "x86_64": "c68d5ba455c6727dd233bf307b09f415d09e9459cd04c79815d4571f9534f713"
+    "arm64-v8a": "e5408d21cc37ec8c44de8e708fc87413969ba92530dd9615c2c2d1c4c3c8edcc",
+    "armeabi-v7a": "e3ca0b1d47fd20eafa867c2151fba7e536b1bbb5b303f52227b276c477fbea08",
+    "x86_64": "021d086492b52b80b33e8cd57e93f913c1a27cf6cd72b050ddb2b4e630516449"
   },
   "changelog": [
-    "Fixed AniList auto-update for shifted season/cour numbering (e.g. Ep 13–25 mapping to AniList Ep 1–13) and multiplication-sign title matching (`SPY×FAMILY Part 2` / `Cour 2`)",
-    "Fixed 100% episode completion silently skipping progress save & AniList sync, lowered default completion threshold to 85% (configurable 75%–95%), and bypassed stale baselines for live watches",
-    "Added AniList synced/pending episode badges, `AL` episode labels, long-press mark-watched actions, live-preview episode offset editor, and a Continue Ep quick button on the Watch tab",
-    "Enabled `+1` progress increments for airing shows on Lists, added honest queued vs synced player toasts, and added a Pending Queue viewer with threshold controls in Tracking Settings"
+    "Redesigned Settings category headers with a calm Quiet Editorial layout, pinned kanji stamp, and frosted collapsed bar — removing the Hero morph animation and fixing blank Bento tiles after back/predictive-back gestures",
+    "Changed default AniList completion threshold to `95%` with a new `On end` option (`85%` / `90%` / `95%` / `On end`), dropped the premature mid-episode queued toast, and ensured auto-next at episode end marks completion even under `On end`",
+    "Kept `latestResumableEpisode` aligned with the selected completion threshold so Home resume matches your AniList setting",
+    "Fixed `ANILIST` section header spacing on Tracking Settings (both connected and disconnected, no duplicate label) and updated privacy copy in the About sheet"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.7.0",
+      "build": 24,
+      "changelog": [
+        "Redesigned Settings category headers with a calm Quiet Editorial layout, pinned kanji stamp, and frosted collapsed bar — removing the Hero morph animation and fixing blank Bento tiles after back/predictive-back gestures",
+        "Changed default AniList completion threshold to `95%` with a new `On end` option (`85%` / `90%` / `95%` / `On end`), dropped the premature mid-episode queued toast, and ensured auto-next at episode end marks completion even under `On end`",
+        "Kept `latestResumableEpisode` aligned with the selected completion threshold so Home resume matches your AniList setting",
+        "Fixed `ANILIST` section header spacing on Tracking Settings (both connected and disconnected, no duplicate label) and updated privacy copy in the About sheet"
+      ]
+    },
     {
       "version": "2.6.4",
       "build": 23,
