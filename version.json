@@ -1,31 +1,39 @@
 {
-  "latest_version": "2.7.0",
-  "latest_build": 4024,
-  "apk_build": 24,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0.apk",
+  "latest_version": "2.8.0",
+  "latest_build": 4025,
+  "apk_build": 25,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.7.0/mirai-2.7.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2024,
-    "armeabi-v7a": 1024,
-    "x86_64": 4024
+    "arm64-v8a": 2025,
+    "armeabi-v7a": 1025,
+    "x86_64": 4025
   },
   "sha256": {
-    "arm64-v8a": "e5408d21cc37ec8c44de8e708fc87413969ba92530dd9615c2c2d1c4c3c8edcc",
-    "armeabi-v7a": "e3ca0b1d47fd20eafa867c2151fba7e536b1bbb5b303f52227b276c477fbea08",
-    "x86_64": "021d086492b52b80b33e8cd57e93f913c1a27cf6cd72b050ddb2b4e630516449"
+    "arm64-v8a": "065b369356e8595e1731023b7beea44f154d9a73b967deb9937bdcc50581cdff",
+    "armeabi-v7a": "e5b28eede27ee4f66b94218bf36829b250afad0068b8492cadee64c0327b9891",
+    "x86_64": "9e7e24d843070c16356175321ee6d1931dfbba22f4996db09f50cfc2a13a486f"
   },
   "changelog": [
-    "Redesigned Settings category headers with a calm Quiet Editorial layout, pinned kanji stamp, and frosted collapsed bar — removing the Hero morph animation and fixing blank Bento tiles after back/predictive-back gestures",
-    "Changed default AniList completion threshold to `95%` with a new `On end` option (`85%` / `90%` / `95%` / `On end`), dropped the premature mid-episode queued toast, and ensured auto-next at episode end marks completion even under `On end`",
-    "Kept `latestResumableEpisode` aligned with the selected completion threshold so Home resume matches your AniList setting",
-    "Fixed `ANILIST` section header spacing on Tracking Settings (both connected and disconnected, no duplicate label) and updated privacy copy in the About sheet"
+    "Refreshed bottom navigation with a frosted matte dock and custom Explore/Lists icons",
+    "Added list status chips and a configurable default list status",
+    "Refined Search with cleaner styling and smoother open/close animation"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.8.0",
+      "build": 25,
+      "changelog": [
+        "Refreshed bottom navigation with a frosted matte dock and custom Explore/Lists icons",
+        "Added list status chips and a configurable default list status",
+        "Refined Search with cleaner styling and smoother open/close animation"
+      ]
+    },
     {
       "version": "2.7.0",
       "build": 24,
