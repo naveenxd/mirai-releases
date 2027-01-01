@@ -1,30 +1,49 @@
 {
-  "latest_version": "2.8.0",
-  "latest_build": 4025,
-  "apk_build": 25,
-  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0.apk",
+  "latest_version": "2.9.0",
+  "latest_build": 4026,
+  "apk_build": 26,
+  "apk_url": "https://github.com/naveenxd/mirai-releases/releases/download/v2.9.0/mirai-2.9.0.apk",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.8.0/mirai-2.8.0-x86_64.apk"
+    "arm64-v8a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.9.0/mirai-2.9.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/naveenxd/mirai-releases/releases/download/v2.9.0/mirai-2.9.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/naveenxd/mirai-releases/releases/download/v2.9.0/mirai-2.9.0-x86_64.apk"
   },
   "apk_builds": {
-    "arm64-v8a": 2025,
-    "armeabi-v7a": 1025,
-    "x86_64": 4025
+    "arm64-v8a": 2026,
+    "armeabi-v7a": 1026,
+    "x86_64": 4026
   },
   "sha256": {
-    "arm64-v8a": "065b369356e8595e1731023b7beea44f154d9a73b967deb9937bdcc50581cdff",
-    "armeabi-v7a": "e5b28eede27ee4f66b94218bf36829b250afad0068b8492cadee64c0327b9891",
-    "x86_64": "9e7e24d843070c16356175321ee6d1931dfbba22f4996db09f50cfc2a13a486f"
+    "arm64-v8a": "746c556a31ffd7d7b3dc4c6b27a2e91edff794e497697a0a4c90e5d590a9a7d4",
+    "armeabi-v7a": "67620e7c86df932d214627e6403697289711131a414fef822b75cbcd0d6860e2",
+    "x86_64": "83adcc5c49dacee4817f5de025006dcd9841c58a6b3444d0c6692ac68c4c8415"
   },
   "changelog": [
-    "Refreshed bottom navigation with a frosted matte dock and custom Explore/Lists icons",
-    "Added list status chips and a configurable default list status",
-    "Refined Search with cleaner styling and smoother open/close animation"
+    "Added Franchise Timeline with Path and Spine views, seamless S-curve road, cached-first loading, category and format filters, and release-order grouping",
+    "Fixed Franchise Timeline pulling unrelated anime through cameo and crossover links so franchises show only true related entries",
+    "Redesigned My List with flat underline tabs, franchise group cards, bulk mode, a polished entry editor, opaque bottom sheets, and unified filter chips",
+    "Upgraded AniList syncing with a unified offline mutation queue, legacy migration, conflict resolution UI, re-flush safety during active syncs, and completion policy toggles",
+    "Overhauled Statistics on a single local analytics engine with Released vs Finished years, completion rhythm, outcome and rewatch breakdowns, universal title drill-downs, and clearer labels",
+    "Added Reduce Motion (System, On, Off) and default Franchise Timeline view controls in Appearance settings",
+    "Improved Ink dark-theme text contrast, light-theme search bar colors, flush-right Spotlight rows, section heading wrapping, and capitalized airing statuses on Relations cards",
+    "Fixed crashes on empty or negative stats, editor, Wrapped, and reel states, closed-cubit emits, an update sheet animation leak, long update changelog overflow, and changelog network cleanup"
   ],
   "force_update": true,
   "history": [
+    {
+      "version": "2.9.0",
+      "build": 26,
+      "changelog": [
+        "Added Franchise Timeline with Path and Spine views, seamless S-curve road, cached-first loading, category and format filters, and release-order grouping",
+        "Fixed Franchise Timeline pulling unrelated anime through cameo and crossover links so franchises show only true related entries",
+        "Redesigned My List with flat underline tabs, franchise group cards, bulk mode, a polished entry editor, opaque bottom sheets, and unified filter chips",
+        "Upgraded AniList syncing with a unified offline mutation queue, legacy migration, conflict resolution UI, re-flush safety during active syncs, and completion policy toggles",
+        "Overhauled Statistics on a single local analytics engine with Released vs Finished years, completion rhythm, outcome and rewatch breakdowns, universal title drill-downs, and clearer labels",
+        "Added Reduce Motion (System, On, Off) and default Franchise Timeline view controls in Appearance settings",
+        "Improved Ink dark-theme text contrast, light-theme search bar colors, flush-right Spotlight rows, section heading wrapping, and capitalized airing statuses on Relations cards",
+        "Fixed crashes on empty or negative stats, editor, Wrapped, and reel states, closed-cubit emits, an update sheet animation leak, long update changelog overflow, and changelog network cleanup"
+      ]
+    },
     {
       "version": "2.8.0",
       "build": 25,
